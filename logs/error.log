@@ -1,0 +1,19 @@
+2026-03-15 09:57:36: (node:1107) ExperimentalWarning: CommonJS module /opt/homebrew/lib/node_modules/npm/node_modules/debug/src/node.js is loading ES Module /opt/homebrew/lib/node_modules/npm/node_modules/supports-color/index.js using require().
+2026-03-15 09:57:36: Support for loading ES Module in require() is an experimental feature and might change at any time
+2026-03-15 09:57:36: (Use `node --trace-warnings ...` to show where the warning was created)
+2026-03-15 09:58:28:   [verify] All attempts failed
+2026-03-15 09:59:00:   [verify] All attempts failed
+2026-03-15 12:00:00: (node:51320) ExperimentalWarning: CommonJS module /opt/homebrew/lib/node_modules/npm/node_modules/debug/src/node.js is loading ES Module /opt/homebrew/lib/node_modules/npm/node_modules/supports-color/index.js using require().
+2026-03-15 12:00:00: Support for loading ES Module in require() is an experimental feature and might change at any time
+2026-03-15 12:00:00: (Use `node --trace-warnings ...` to show where the warning was created)
+2026-03-15 12:00:16:   [verify] All attempts failed
+2026-03-15 12:00:49:   [verify] All attempts failed
+2026-03-15 12:01:52:   [verify] All attempts failed
+2026-03-15 12:19:42: (node:59818) ExperimentalWarning: CommonJS module /opt/homebrew/lib/node_modules/npm/node_modules/debug/src/node.js is loading ES Module /opt/homebrew/lib/node_modules/npm/node_modules/supports-color/index.js using require().
+2026-03-15 12:19:42: Support for loading ES Module in require() is an experimental feature and might change at any time
+2026-03-15 12:19:42: (Use `node --trace-warnings ...` to show where the warning was created)
+2026-03-15 12:22:10:   [verify] All attempts failed
+2026-03-15 18:00:00: (node:27895) ExperimentalWarning: CommonJS module /opt/homebrew/lib/node_modules/npm/node_modules/debug/src/node.js is loading ES Module /opt/homebrew/lib/node_modules/npm/node_modules/supports-color/index.js using require().
+2026-03-15 18:00:00: Support for loading ES Module in require() is an experimental feature and might change at any time
+2026-03-15 18:00:00: (Use `node --trace-warnings ...` to show where the warning was created)
+2026-03-15 18:03:19:   [verify] All attempts failed

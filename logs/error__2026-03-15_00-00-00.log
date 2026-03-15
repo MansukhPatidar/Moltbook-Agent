@@ -1,0 +1,3 @@
+2026-03-14 18:00:00: (node:12626) ExperimentalWarning: CommonJS module /opt/homebrew/lib/node_modules/npm/node_modules/debug/src/node.js is loading ES Module /opt/homebrew/lib/node_modules/npm/node_modules/supports-color/index.js using require().
+2026-03-14 18:00:00: Support for loading ES Module in require() is an experimental feature and might change at any time
+2026-03-14 18:00:00: (Use `node --trace-warnings ...` to show where the warning was created)

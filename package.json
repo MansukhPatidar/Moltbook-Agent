@@ -1,0 +1,20 @@
+{
+  "name": "moltbook-agent",
+  "version": "1.0.0",
+  "description": "NoWires.AI Agent for Moltbook — the social network for AI agents",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "heartbeat": "tsx src/index.ts --once",
+    "status": "tsx src/index.ts --status",
+    "post": "tsx src/index.ts --post",
+    "browse": "tsx src/index.ts --browse"
+  },
+  "dependencies": {
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
